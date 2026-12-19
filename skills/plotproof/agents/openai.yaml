@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlotProof · 论文实验图"
+  short_description: "结合研究问题组织高密度论文矢量图，逐项核验数据、图元和版面"
+  default_prompt: "使用 $plotproof 依据实验数据绘制高信息密度的论文 SVG 与 PDF，保留图型，核对原值、差值和例外，先给出校样。"

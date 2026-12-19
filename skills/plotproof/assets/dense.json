@@ -1,0 +1,455 @@
+{
+  "name": "Synthetic demonstration only",
+  "counts_at_steps_0_to_127": [
+    0,
+    49,
+    46,
+    44,
+    42,
+    40,
+    39,
+    38,
+    37,
+    35,
+    32,
+    29,
+    25,
+    25,
+    22,
+    22,
+    17,
+    16,
+    15,
+    12,
+    11,
+    11,
+    10,
+    10,
+    11,
+    10,
+    9,
+    7,
+    7,
+    7,
+    6,
+    6,
+    7,
+    7,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    11,
+    10,
+    9,
+    8,
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    5,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    2,
+    2,
+    2,
+    58
+  ],
+  "threshold": 48,
+  "bin_width": 8,
+  "bar_multiplier": "1.8",
+  "models": [
+    "Method A",
+    "Method B",
+    "Method C",
+    "Method D",
+    "Method E"
+  ],
+  "budget_pct": [
+    "63.2",
+    "79.7",
+    "86.5",
+    "93.8"
+  ],
+  "groups": [
+    "Clean",
+    "Shift",
+    "Sparse",
+    "Mixed"
+  ],
+  "per_run": 1000,
+  "results": [
+    {
+      "group": "Clean",
+      "model": "Method A",
+      "strict": [
+        854,
+        871,
+        888
+      ],
+      "relaxed": [
+        972,
+        978,
+        984
+      ]
+    },
+    {
+      "group": "Clean",
+      "model": "Method B",
+      "strict": [
+        777,
+        791,
+        805
+      ],
+      "relaxed": [
+        933,
+        939,
+        945
+      ]
+    },
+    {
+      "group": "Clean",
+      "model": "Method C",
+      "strict": [
+        658,
+        681,
+        704
+      ],
+      "relaxed": [
+        845,
+        851,
+        857
+      ]
+    },
+    {
+      "group": "Clean",
+      "model": "Method D",
+      "strict": [
+        606,
+        625,
+        644
+      ],
+      "relaxed": [
+        811,
+        817,
+        823
+      ]
+    },
+    {
+      "group": "Clean",
+      "model": "Method E",
+      "strict": [
+        364,
+        403,
+        442
+      ],
+      "relaxed": [
+        566,
+        572,
+        578
+      ]
+    },
+    {
+      "group": "Shift",
+      "model": "Method A",
+      "strict": [
+        814,
+        843,
+        872
+      ],
+      "relaxed": [
+        963,
+        969,
+        975
+      ]
+    },
+    {
+      "group": "Shift",
+      "model": "Method B",
+      "strict": [
+        588,
+        606,
+        624
+      ],
+      "relaxed": [
+        883,
+        889,
+        895
+      ]
+    },
+    {
+      "group": "Shift",
+      "model": "Method C",
+      "strict": [
+        548,
+        557,
+        566
+      ],
+      "relaxed": [
+        767,
+        773,
+        779
+      ]
+    },
+    {
+      "group": "Shift",
+      "model": "Method D",
+      "strict": [
+        456,
+        473,
+        490
+      ],
+      "relaxed": [
+        762,
+        768,
+        774
+      ]
+    },
+    {
+      "group": "Shift",
+      "model": "Method E",
+      "strict": [
+        224,
+        259,
+        294
+      ],
+      "relaxed": [
+        442,
+        448,
+        454
+      ]
+    },
+    {
+      "group": "Sparse",
+      "model": "Method A",
+      "strict": [
+        777,
+        811,
+        845
+      ],
+      "relaxed": [
+        943,
+        949,
+        955
+      ]
+    },
+    {
+      "group": "Sparse",
+      "model": "Method B",
+      "strict": [
+        571,
+        596,
+        621
+      ],
+      "relaxed": [
+        840,
+        846,
+        852
+      ]
+    },
+    {
+      "group": "Sparse",
+      "model": "Method C",
+      "strict": [
+        471,
+        487,
+        503
+      ],
+      "relaxed": [
+        720,
+        726,
+        732
+      ]
+    },
+    {
+      "group": "Sparse",
+      "model": "Method D",
+      "strict": [
+        424,
+        443,
+        462
+      ],
+      "relaxed": [
+        688,
+        694,
+        700
+      ]
+    },
+    {
+      "group": "Sparse",
+      "model": "Method E",
+      "strict": [
+        192,
+        216,
+        240
+      ],
+      "relaxed": [
+        417,
+        423,
+        429
+      ]
+    },
+    {
+      "group": "Mixed",
+      "model": "Method A",
+      "strict": [
+        794,
+        817,
+        840
+      ],
+      "relaxed": [
+        965,
+        971,
+        977
+      ]
+    },
+    {
+      "group": "Mixed",
+      "model": "Method B",
+      "strict": [
+        725,
+        743,
+        761
+      ],
+      "relaxed": [
+        921,
+        927,
+        933
+      ]
+    },
+    {
+      "group": "Mixed",
+      "model": "Method C",
+      "strict": [
+        636,
+        661,
+        686
+      ],
+      "relaxed": [
+        841,
+        847,
+        853
+      ]
+    },
+    {
+      "group": "Mixed",
+      "model": "Method D",
+      "strict": [
+        554,
+        586,
+        618
+      ],
+      "relaxed": [
+        797,
+        803,
+        809
+      ]
+    },
+    {
+      "group": "Mixed",
+      "model": "Method E",
+      "strict": [
+        329,
+        353,
+        377
+      ],
+      "relaxed": [
+        525,
+        531,
+        537
+      ]
+    }
+  ],
+  "tolerances": {
+    "strict": "0.05",
+    "relaxed": "0.20"
+  },
+  "uncertainty": {
+    "series": "strict",
+    "statistic": "sample standard deviation",
+    "ddof": 1,
+    "runs": 3
+  },
+  "budget_models": [
+    "Method A",
+    "Method B",
+    "Method C",
+    "Method D"
+  ],
+  "budget_reference_pct": "100"
+}

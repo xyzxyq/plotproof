@@ -1,0 +1,222 @@
+{
+  "name": "Synthetic demonstration only",
+  "methods": [
+    "Method A",
+    "Method B",
+    "Method C",
+    "Method D",
+    "Method E"
+  ],
+  "tasks": [
+    "Core",
+    "Shift",
+    "Rare",
+    "Long",
+    "Noise",
+    "Mixed"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "budget_ms": 40,
+  "trials_per_task": 1000,
+  "records": [
+    {
+      "method": "Method A",
+      "size": "S",
+      "latency_ms": 15,
+      "hits": [
+        770,
+        646,
+        619,
+        740,
+        680,
+        595
+      ]
+    },
+    {
+      "method": "Method A",
+      "size": "M",
+      "latency_ms": 32,
+      "hits": [
+        932,
+        801,
+        784,
+        898,
+        831,
+        756
+      ]
+    },
+    {
+      "method": "Method A",
+      "size": "L",
+      "latency_ms": 54,
+      "hits": [
+        981,
+        857,
+        830,
+        951,
+        891,
+        806
+      ]
+    },
+    {
+      "method": "Method B",
+      "size": "S",
+      "latency_ms": 12,
+      "hits": [
+        741,
+        728,
+        526,
+        713,
+        548,
+        525
+      ]
+    },
+    {
+      "method": "Method B",
+      "size": "M",
+      "latency_ms": 30,
+      "hits": [
+        859,
+        839,
+        647,
+        827,
+        655,
+        642
+      ]
+    },
+    {
+      "method": "Method B",
+      "size": "L",
+      "latency_ms": 48,
+      "hits": [
+        929,
+        916,
+        714,
+        901,
+        736,
+        713
+      ]
+    },
+    {
+      "method": "Method C",
+      "size": "S",
+      "latency_ms": 8,
+      "hits": [
+        723,
+        588,
+        529,
+        648,
+        505,
+        444
+      ]
+    },
+    {
+      "method": "Method C",
+      "size": "M",
+      "latency_ms": 26,
+      "hits": [
+        854,
+        712,
+        663,
+        775,
+        625,
+        574
+      ]
+    },
+    {
+      "method": "Method C",
+      "size": "L",
+      "latency_ms": 42,
+      "hits": [
+        918,
+        783,
+        724,
+        843,
+        700,
+        639
+      ]
+    },
+    {
+      "method": "Method D",
+      "size": "S",
+      "latency_ms": 18,
+      "hits": [
+        642,
+        550,
+        498,
+        712,
+        537,
+        439
+      ]
+    },
+    {
+      "method": "Method D",
+      "size": "M",
+      "latency_ms": 37,
+      "hits": [
+        748,
+        649,
+        607,
+        814,
+        632,
+        544
+      ]
+    },
+    {
+      "method": "Method D",
+      "size": "L",
+      "latency_ms": 61,
+      "hits": [
+        834,
+        742,
+        690,
+        904,
+        729,
+        631
+      ]
+    },
+    {
+      "method": "Method E",
+      "size": "S",
+      "latency_ms": 22,
+      "hits": [
+        695,
+        603,
+        521,
+        696,
+        596,
+        484
+      ]
+    },
+    {
+      "method": "Method E",
+      "size": "M",
+      "latency_ms": 44,
+      "hits": [
+        801,
+        716,
+        624,
+        806,
+        713,
+        591
+      ]
+    },
+    {
+      "method": "Method E",
+      "size": "L",
+      "latency_ms": 66,
+      "hits": [
+        870,
+        785,
+        693,
+        875,
+        782,
+        660
+      ]
+    }
+  ]
+}
